@@ -1,6 +1,7 @@
-Welcome to the sd-project-study-abroad-app wiki!
+Welcome to the sd-project-study-abroad-app wiki! This wiki is intended to aid in the future development and eventual release of the UW Abroad App and other related assets as part of the Study Abroad Project (SAP).
 
-[Example Admin Portal](https://github.com/cosc495x2019/sd-project-study-abroad-app/wiki/Admin-Portal)
+## Azure Back-End
+The back-end is hosted through Microsofts Azure using Azure Web Apps, AzureSQL, Azure Active Directory, and Azure Application Insights. For more on deploying the Azure Backend see the [Backend Deployment Page](https://github.com/cosc495x2019/sd-project-study-abroad-app/wiki/Backend-Deployment) for information on the Admin Portal as well as using the Active Directory manifest file see [Admin Portal](https://github.com/cosc495x2019/sd-project-study-abroad-app/wiki/Admin-Portal).
 
 ***
 ## Mobile Front-End
