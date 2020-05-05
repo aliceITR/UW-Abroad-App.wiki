@@ -1,6 +1,7 @@
 # Incoming
-The incoming section has 4 sub-pages on the incoming home page. Those the sections are University Information, Laramie Facts, Areas of Study, and a map of the University of Wyoming Laramie Campus. 
-##University of Wyoming Facts:
+The incoming section has 4 sub-pages on the incoming home page. Those the sections are University Information, Laramie Facts, Areas of Study, and a map of the University of Wyoming Laramie Campus. <br>
+<img src ="https://github.com/cosc495x2019/sd-project-study-abroad-app/blob/master/docs/picture_assets/app_incoming_home_page.png?raw=true" width="200">
+## University of Wyoming Facts:
 This page is loaded by a hard-coded XML page through the XML Resource Fragment. The switch statement for this class loads the University of Wyoming Facts page if passed a 1 when the XML resource fragment is created.
 ## Laramie Facts: 
 This page is loaded by a hard-coded XML page through the XML Resource Fragment. The switch statement for this class loads the Laramie Facts page if passed a 0 or nothing. This page is the default page that will load if no parameters are passed in the generation of the XML resource fragment. 
