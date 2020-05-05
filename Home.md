@@ -1,3 +1,4 @@
+# Study Abroad App
 Welcome to the sd-project-study-abroad-app wiki! This wiki is intended to aid in the future development and eventual release of the UW Abroad App and other related assets as part of the Study Abroad Project (SAP).
 
 ## Azure Back-End
