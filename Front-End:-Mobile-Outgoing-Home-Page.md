@@ -1,11 +1,20 @@
 # Outgoing
-The outgoing section has 4 sub-pages on the incoming home page. Those the sections are Virtual Information, Explore Your Options, How to prepare, and the Education Abroad handbook. <br>
-*insert picture here*
+The outgoing section has 4 sub-pages on the incoming home page. Those the sections are Virtual Information, Explore Your Options, How to prepare, and the Education Abroad handbook. <br><br>
+<img src = "https://github.com/cosc495x2019/sd-project-study-abroad-app/blob/master/docs/picture_assets/outgoing_home_page.png?raw=true" width = "200">
+<br>
 ## Virtual Information:
-This page is loaded by an HTML link that is hardcoded into the strings section. It also uses the htmlViewerFragment to open the website and the htmlViewerLoaderFragment to load the URL.
+This page is loaded by an HTML link that is hardcoded into the strings section. It also uses the htmlViewerFragment to open the website and the htmlViewerLoaderFragment to load the URL.<br><br>
+<img src = "https://github.com/cosc495x2019/sd-project-study-abroad-app/blob/master/docs/picture_assets/virtual_info.png?raw=true" width = "200">
+<br>
 ## Explore your options: 
-This page reads from the back-end database Exchange Programs table. This has some code from Microsoft and Google and is possible because we imported the OkHTTP3 into the gradle. The Major fragment pulls the information from the database and feeds it into the Major Adapter Fragment which handles putting the data into a recycler view. The process involves incrementally going through data passed and making a card-view.
+This page reads from the back-end database Exchange Programs table. This has some code from Microsoft and Google and is possible because we imported the OkHTTP3 into the gradle. The Major fragment pulls the information from the database and feeds it into the Major Adapter Fragment which handles putting the data into a recycler view. The process involves incrementally going through data passed and making a card-view.<br><br>
+<img src = "https://github.com/cosc495x2019/sd-project-study-abroad-app/blob/master/docs/picture_assets/exchange_universities.png?raw=true" width = "200">
+<br>
 ## How to prepare: 
-This page is loaded by an HTML link that is hardcoded into the strings section. It also uses the htmlViewerFragment to open the website and the htmlViewerLoaderFragment to load the URL.
+This page is loaded by an HTML link that is hardcoded into the strings section. It also uses the htmlViewerFragment to open the website and the htmlViewerLoaderFragment to load the URL.<br><br>
+<img src = "https://github.com/cosc495x2019/sd-project-study-abroad-app/blob/master/docs/picture_assets/steps_to_study_abroad.png?raw=true" width = "200">
+<br>
 ## Education Abroad Handbook: 
-This page is generated in the PDF viewer fragment. The pdf viewer code is imported from [https://github.com/barteksc/AndroidPdfViewer](https://github.com/barteksc/AndroidPdfViewer). This code handles all of the background handling of a PDF. In the PDF viewer fragment, the Education Abroad Handbook is loaded when passed a 0 or nothing during creation. There is a switch statement that loads a different PDF depending on what is passed and this is the default PDF that will be loaded upon encountering an error.
+This page is generated in the PDF viewer fragment. The pdf viewer code is imported from [https://github.com/barteksc/AndroidPdfViewer](https://github.com/barteksc/AndroidPdfViewer). This code handles all of the background handling of a PDF. In the PDF viewer fragment, the Education Abroad Handbook is loaded when passed a 0 or nothing during creation. There is a switch statement that loads a different PDF depending on what is passed and this is the default PDF that will be loaded upon encountering an error.<br><br>
+<img src = "https://github.com/cosc495x2019/sd-project-study-abroad-app/blob/master/docs/picture_assets/education_abroad_handbook.png?raw=true" width = "200">
+<br>
