@@ -4,8 +4,8 @@ The outgoing section has 4 sub-pages on the incoming home page. Those the sectio
 ## Virtual Information:
 temp
 ## Explore your options: 
-temp
+This page reads from the back-end database Exchange Programs table. This has some code from Microsoft and Google and is possible because we imported the OkHTTP3 into the gradle. The Major fragment pulls the information from the database and feeds it into the Major Adapter Fragment which handles putting the data into a recycler view. The process involves incrementally going through data passed and making a card-view.
 ## How to prepare: 
-This page reads from the back-end database Major table. This has some code from Microsoft and Google and is possible because we imported the OkHTTP3 into the gradle. The Major fragment pulls the information from the database and feeds it into the Major Adapter Fragment which handles putting the data into a recycler view. The process involves incrementally going through data passed and making a card-view.
+temp
 ## Education Abroad Handbook: 
 This page is generated in the PDF viewer fragment. The pdf viewer code is imported from [https://github.com/barteksc/AndroidPdfViewer](https://github.com/barteksc/AndroidPdfViewer). This code handles all of the background handling of a PDF. In the PDF viewer fragment, the Education Abroad Handbook is loaded when passed a 0 or nothing during creation. There is a switch statement that loads a different PDF depending on what is passed and this is the default PDF that will be loaded upon encountering an error.
