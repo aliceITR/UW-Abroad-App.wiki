@@ -8,7 +8,7 @@ ie. [uwyo.edu](https://www.uwyo.edu/)<br><br>
 <img src = "https://github.com/cosc495x2019/sd-project-study-abroad-app/blob/master/docs/picture_assets/virtual_info.png?raw=true" width = "200">
 <br>
 ## Explore your options: 
-This page reads from the back-end database Exchange Programs table. This has some code from Microsoft and Google and is possible because we imported the OkHTTP3 into the gradle. The source code for that is located at [https://github.com/square/okhttp](https://github.com/square/okhttp). The Major fragment pulls the information from the database and feeds it into the Major Adapter Fragment which handles putting the data into a recycler view. The process involves incrementally going through data passed and making a card-view.<br><br>
+This page reads from the back-end database Exchange Programs table. This has some code from Microsoft and Google and is possible because we imported the OkHTTP3 into the gradle. The source code for that is located at [https://github.com/square/okhttp](https://github.com/square/okhttp). The schoolFragment pulls the information from the database and feeds it into the schoolAdapter Fragment which handles putting the data into a recycler view. The process involves incrementally going through data passed and making a card-view.<br><br>
 <img src = "https://github.com/cosc495x2019/sd-project-study-abroad-app/blob/master/docs/picture_assets/exchange_universities.png?raw=true" width = "200">
 <br>
 ## How to prepare: 
